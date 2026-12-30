@@ -102,3 +102,12 @@
 任何人都可以理解、使用、修改、批评或拒绝这个框架。文字采用 [CC BY-SA 4.0](LICENSE) 许可；转载、翻译和改写需署名，并以相同许可开放。
 
 作者：多恩 / touen
+
+问题反馈：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>微信</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="微信二维码">
+
+</details>
