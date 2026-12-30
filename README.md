@@ -1,7 +1,5 @@
 # 多恩可能性之圆｜认账，但不认命
 
-**[夸克网盘离线下载](https://pan.quark.cn/s/8ecb83c7e06c)**　下载源码 ZIP 后解压，保留完整目录结构。 文件夹内附版本和 SHA-256 校验值。
-
 > **一次失败是一次结果，不是整个人生的判决。**
 
 有时，一次失利就会让人开始怀疑自己。“人生到底有什么意义”这个问题，也可能让人迟迟无法行动。
@@ -39,6 +37,8 @@
 ---
 
 ## 按需要选择阅读
+
+[从 GitHub 下载完整资料](https://github.com/touensan/touen-circle-of-possibility/archive/refs/heads/main.zip)。如果在中国大陆访问 GitHub 时下载缓慢或连接不稳定，可改用[夸克网盘备用下载](https://pan.quark.cn/s/8ecb83c7e06c)。
 
 - **现在就想行动：** [5 分钟行动卡](docs/zh-CN/PRACTICE.md)
 - **零基础理解：** [A 版大众导读](docs/zh-CN/README.md)
